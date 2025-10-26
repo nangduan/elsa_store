@@ -1,0 +1,11 @@
+{
+  "@@locale": "vi",
+  "appTitle": "ELSA Fashion",
+  "settings": "Cài đặt",
+  "darkMode": "Chế độ tối",
+  "language": "Ngôn ngữ",
+  "logout": "Đăng xuất",
+  "confirmLogout": "Bạn có chắc chắn muốn đăng xuất không?",
+  "cancel": "Hủy",
+  "confirm": "Xác nhận"
+}

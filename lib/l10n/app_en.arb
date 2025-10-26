@@ -1,0 +1,11 @@
+{
+  "@@locale": "en",
+  "appTitle": "ELSA Fashion",
+  "settings": "Settings",
+  "darkMode": "Dark Mode",
+  "language": "Language",
+  "logout": "Logout",
+  "confirmLogout": "Are you sure you want to log out?",
+  "cancel": "Cancel",
+  "confirm": "Confirm"
+}
